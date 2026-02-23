@@ -89,7 +89,7 @@ def mini_math_game():
     import re
 
     #functions
-    def is_float_regex(s):
+    def is_float_regex(s):                  #פונקצייה שבודקת אם עשרוני מהג'מאני
         pattern = r'^-?\d+(\.\d+)?$'
         return bool(re.match(pattern, s))   #רציתי קצת לשדרג את הקוד והחוויה
 
